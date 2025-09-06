@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="MYdataxsd" targetNamespace="http://tempuri.org/MYdataxsd.xsd" xmlns:mstns="http://tempuri.org/MYdataxsd.xsd" xmlns="http://tempuri.org/MYdataxsd.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="MYdataxsd" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="MYdataxsd" msprop:Generator_UserDSName="MYdataxsd">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dt分期" msprop:Generator_TableClassName="dt分期DataTable" msprop:Generator_TableVarName="tabledt分期" msprop:Generator_RowChangedName="dt分期RowChanged" msprop:Generator_TablePropName="dt分期" msprop:Generator_RowDeletingName="dt分期RowDeleting" msprop:Generator_RowChangingName="dt分期RowChanging" msprop:Generator_RowEvHandlerName="dt分期RowChangeEventHandler" msprop:Generator_RowDeletedName="dt分期RowDeleted" msprop:Generator_RowClassName="dt分期Row" msprop:Generator_UserTableName="dt分期" msprop:Generator_RowEvArgName="dt分期RowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="总频次" msprop:Generator_ColumnVarNameInTable="column总频次" msprop:Generator_ColumnPropNameInRow="总频次" msprop:Generator_ColumnPropNameInTable="总频次Column" msprop:Generator_UserColumnName="总频次" type="xs:string" minOccurs="0" />
+              <xs:element name="总频次数" msprop:Generator_ColumnVarNameInTable="column总频次数" msprop:Generator_ColumnPropNameInRow="总频次数" msprop:Generator_ColumnPropNameInTable="总频次数Column" msprop:Generator_UserColumnName="总频次数" type="xs:string" minOccurs="0" />
+              <xs:element name="当前时" msprop:Generator_ColumnVarNameInTable="column当前时" msprop:Generator_ColumnPropNameInRow="当前时" msprop:Generator_ColumnPropNameInTable="当前时Column" msprop:Generator_UserColumnName="当前时" type="xs:string" minOccurs="0" />
+              <xs:element name="当前频" msprop:Generator_ColumnVarNameInTable="column当前频" msprop:Generator_ColumnPropNameInRow="当前频" msprop:Generator_ColumnPropNameInTable="当前频Column" msprop:Generator_UserColumnName="当前频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_2期数" msprop:Generator_ColumnVarNameInTable="column12期数" msprop:Generator_ColumnPropNameInRow="_12期数" msprop:Generator_ColumnPropNameInTable="_12期数Column" msprop:Generator_UserColumnName="12期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_2期频" msprop:Generator_ColumnVarNameInTable="column12期频" msprop:Generator_ColumnPropNameInRow="_12期频" msprop:Generator_ColumnPropNameInTable="_12期频Column" msprop:Generator_UserColumnName="12期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0032_4期数" msprop:Generator_ColumnVarNameInTable="column24期数" msprop:Generator_ColumnPropNameInRow="_24期数" msprop:Generator_ColumnPropNameInTable="_24期数Column" msprop:Generator_UserColumnName="24期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0032_4期频" msprop:Generator_ColumnVarNameInTable="column24期频" msprop:Generator_ColumnPropNameInRow="_24期频" msprop:Generator_ColumnPropNameInTable="_24期频Column" msprop:Generator_UserColumnName="24期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_6期数" msprop:Generator_ColumnVarNameInTable="column36期数" msprop:Generator_ColumnPropNameInRow="_36期数" msprop:Generator_ColumnPropNameInTable="_36期数Column" msprop:Generator_UserColumnName="36期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_6期频" msprop:Generator_ColumnVarNameInTable="column36期频" msprop:Generator_ColumnPropNameInRow="_36期频" msprop:Generator_ColumnPropNameInTable="_36期频Column" msprop:Generator_UserColumnName="36期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_8期数" msprop:Generator_ColumnVarNameInTable="column48期数" msprop:Generator_ColumnPropNameInRow="_48期数" msprop:Generator_ColumnPropNameInTable="_48期数Column" msprop:Generator_UserColumnName="48期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_8期频" msprop:Generator_ColumnVarNameInTable="column48期频" msprop:Generator_ColumnPropNameInRow="_48期频" msprop:Generator_ColumnPropNameInTable="_48期频Column" msprop:Generator_UserColumnName="48期频" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="dt六期" msprop:Generator_TableClassName="dt六期DataTable" msprop:Generator_TableVarName="tabledt六期" msprop:Generator_TablePropName="dt六期" msprop:Generator_RowDeletingName="dt六期RowDeleting" msprop:Generator_RowChangingName="dt六期RowChanging" msprop:Generator_RowEvHandlerName="dt六期RowChangeEventHandler" msprop:Generator_RowDeletedName="dt六期RowDeleted" msprop:Generator_UserTableName="dt六期" msprop:Generator_RowChangedName="dt六期RowChanged" msprop:Generator_RowEvArgName="dt六期RowChangeEvent" msprop:Generator_RowClassName="dt六期Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="_x0036_期数" msprop:Generator_ColumnVarNameInTable="column6期数" msprop:Generator_ColumnPropNameInRow="_6期数" msprop:Generator_ColumnPropNameInTable="_6期数Column" msprop:Generator_UserColumnName="6期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0036_期频" msprop:Generator_ColumnVarNameInTable="column6期频" msprop:Generator_ColumnPropNameInRow="_6期频" msprop:Generator_ColumnPropNameInTable="_6期频Column" msprop:Generator_UserColumnName="6期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_2期数" msprop:Generator_ColumnVarNameInTable="column12期数" msprop:Generator_ColumnPropNameInRow="_12期数" msprop:Generator_ColumnPropNameInTable="_12期数Column" msprop:Generator_UserColumnName="12期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_2期频" msprop:Generator_ColumnVarNameInTable="column12期频" msprop:Generator_ColumnPropNameInRow="_12期频" msprop:Generator_ColumnPropNameInTable="_12期频Column" msprop:Generator_UserColumnName="12期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_8期数" msprop:Generator_ColumnVarNameInTable="column18期数" msprop:Generator_ColumnPropNameInRow="_18期数" msprop:Generator_ColumnPropNameInTable="_18期数Column" msprop:Generator_UserColumnName="18期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0031_8期频" msprop:Generator_ColumnVarNameInTable="column18期频" msprop:Generator_ColumnPropNameInRow="_18期频" msprop:Generator_ColumnPropNameInTable="_18期频Column" msprop:Generator_UserColumnName="18期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0032_4期数" msprop:Generator_ColumnVarNameInTable="column24期数" msprop:Generator_ColumnPropNameInRow="_24期数" msprop:Generator_ColumnPropNameInTable="_24期数Column" msprop:Generator_UserColumnName="24期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0032_4期频" msprop:Generator_ColumnVarNameInTable="column24期频" msprop:Generator_ColumnPropNameInRow="_24期频" msprop:Generator_ColumnPropNameInTable="_24期频Column" msprop:Generator_UserColumnName="24期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_0期数" msprop:Generator_ColumnVarNameInTable="column30期数" msprop:Generator_ColumnPropNameInRow="_30期数" msprop:Generator_ColumnPropNameInTable="_30期数Column" msprop:Generator_UserColumnName="30期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_0期频" msprop:Generator_ColumnVarNameInTable="column30期频" msprop:Generator_ColumnPropNameInRow="_30期频" msprop:Generator_ColumnPropNameInTable="_30期频Column" msprop:Generator_UserColumnName="30期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_6期数" msprop:Generator_ColumnVarNameInTable="column36期数" msprop:Generator_ColumnPropNameInRow="_36期数" msprop:Generator_ColumnPropNameInTable="_36期数Column" msprop:Generator_UserColumnName="36期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0033_6期频" msprop:Generator_ColumnVarNameInTable="column36期频" msprop:Generator_ColumnPropNameInRow="_36期频" msprop:Generator_ColumnPropNameInTable="_36期频Column" msprop:Generator_UserColumnName="36期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_2期数" msprop:Generator_ColumnVarNameInTable="column42期数" msprop:Generator_ColumnPropNameInRow="_42期数" msprop:Generator_ColumnPropNameInTable="_42期数Column" msprop:Generator_UserColumnName="42期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_2期频" msprop:Generator_ColumnVarNameInTable="column42期频" msprop:Generator_ColumnPropNameInRow="_42期频" msprop:Generator_ColumnPropNameInTable="_42期频Column" msprop:Generator_UserColumnName="42期频" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_8期数" msprop:Generator_ColumnVarNameInTable="column48期数" msprop:Generator_ColumnPropNameInRow="_48期数" msprop:Generator_ColumnPropNameInTable="_48期数Column" msprop:Generator_UserColumnName="48期数" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0034_8期频" msprop:Generator_ColumnVarNameInTable="column48期频" msprop:Generator_ColumnPropNameInRow="_48期频" msprop:Generator_ColumnPropNameInTable="_48期频Column" msprop:Generator_UserColumnName="48期频" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
