@@ -1228,6 +1228,8 @@ namespace CPfx
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            UnifyAllGridViewStyles();
+
             dateTimePicker1.Format = DateTimePickerFormat.Short;
             // ★★★ 新增：初始化comboBoxEdithour ★★★
             comboBoxEdithour.Properties.Items.Clear();
@@ -1322,6 +1324,51 @@ namespace CPfx
            // loadsj();
             requesttosqlite();
         }
+
+
+
+
+
+
+
+
+        // 添加这个新方法
+        private void UnifyAllGridViewStyles()
+        {
+            // 统一所有BandedGridView的样式，以gridControl3为标准
+            ConfigureGridViewStyle(this.bandedGridView3);  // gridControl4
+            ConfigureGridViewStyle(this.bandedGridView4);  // gridControl5  
+            ConfigureGridViewStyle(this.bandedGridView7);  // gridControl7
+        }
+
+        private void ConfigureGridViewStyle(DevExpress.XtraGrid.Views.BandedGrid.BandedGridView gridView)
+        {
+            // 与gridControl3(bandedGridView2)保持完全相同的样式
+            gridView.OptionsBehavior.Editable = false;
+            gridView.OptionsBehavior.ReadOnly = true;
+            gridView.OptionsCustomization.AllowGroup = false;
+            gridView.OptionsView.ShowGroupPanel = false;
+            gridView.PaintStyleName = "UltraFlat";
+            gridView.RowHeight = 10;
+
+            // 清除可能存在的自定义字体设置
+            gridView.Appearance.Row.Reset();
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         public void SetBandedGridViewColors(DevExpress.XtraGrid.Views.BandedGrid.BandedGridView bandedGridView)
         {
             // 颜色数组，用于交替 Band 的颜色
